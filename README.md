@@ -70,6 +70,10 @@ Combinator (Rotary 1–4, Button 1–4, Mixer Level), Algoritm, Complex-1, Europ
 
 On macOS the Remote folder is `~/Library/Application Support/Propellerhead Software/Remote/`; on Windows it's `%APPDATA%\Propellerhead Software\Remote\`.
 
+## Discussion
+
+ReasonTalk thread: https://forum.reasontalk.com/viewtopic.php?t=7502172
+
 ## Licence
 
 MIT — see `LICENSE`.
